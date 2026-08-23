@@ -1,0 +1,4 @@
+numpy>=1.24,<3.0
+pandas>=2.0,<3.0
+streamlit>=1.38,<2.0
+pytest>=8.0,<10.0
